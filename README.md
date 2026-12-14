@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# bharat-bytes-digital-heritage-explorer
+Bharat Bytes is a web-based Digital Heritage Explorer designed to showcase India's rich cultural, historical, and architectural heritage. Built using React.js, JavaScript, HTML, and CSS, the platform allows users to explore heritage sites by region, search for historical places, discover featured monuments, and save their favourite destinations.
+>>>>>>> eb4a7d77a27faaa90f94672ed35cd9ffbe0c815b
